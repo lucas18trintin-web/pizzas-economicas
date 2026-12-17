@@ -12,7 +12,7 @@
  * levam a lugar nenhum: mostram um aviso de que a compra ainda não está disponível.
  */
 window.PIZZAS_CONFIG = {
-  KIWIFY_CHECKOUT_URL: "KIWIFY_CHECKOUT_URL_A_DEFINIR",
+  KIWIFY_CHECKOUT_URL: "https://pay.kiwify.com.br/52mdY7O",
 
   // Preço exibido na página (confirmado em Produto/informacoes_produto.md).
   PRECO: "R$ 19,90",
